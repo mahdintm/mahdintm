@@ -40,15 +40,23 @@ I'm Mahdi, a network administrator at [Toman](https://tomanpay.net/) with a focu
 
 ## Selected projects
 
-<img src="./assets/project-highlights.svg" alt="Selected repositories: Get-IP-Iran, CounterStrike-IP and WebRTC." width="100%" />
+<!-- PROJECTS:START -->
 
-| Repository | Focus |
-| :--- | :--- |
-| [**Get-IP-Iran**](https://github.com/mahdintm/Get-IP-Iran) | Iranian IP address lists for MikroTik. |
-| [**CounterStrike-IP**](https://github.com/mahdintm/CounterStrike-IP) | IP list automation with RouterOS exports and tests. |
-| [**WebRTC**](https://github.com/mahdintm/WebRTC) | JavaScript WebRTC project. |
+<img src="./assets/project-highlights.svg" alt="Featured public repositories, updated automatically from GitHub." width="100%" />
+
+| Repository | Focus | Stars |
+| :--- | :--- | ---: |
+| [**netatlas-country-ip-lists**](https://github.com/mahdintm/netatlas-country-ip-lists) | Free country IP lists (IPv4 &amp; IPv6) for MikroTik RouterOS, firewalls and network automation. Updated from NetAtlas by NeginCloud every 15 minutes. | 6 |
+| [**CounterStrike-IP**](https://github.com/mahdintm/CounterStrike-IP) | IP list automation with RouterOS exports and tests. | 1 |
+| [**WebRTC**](https://github.com/mahdintm/WebRTC) | JavaScript WebRTC project. | 1 |
+
+[**NetAtlas download portal**](https://mahdintm.github.io/netatlas-country-ip-lists/) · [**Official NetAtlas**](https://netatlas.negincloud.com/downloads)
 
 [Explore all public repositories →](https://github.com/mahdintm?tab=repositories)
+
+<sub>Featured repository names, descriptions and stars are refreshed automatically from GitHub.</sub>
+
+<!-- PROJECTS:END -->
 
 ## GitHub activity
 

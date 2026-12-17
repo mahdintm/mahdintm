@@ -1,24 +1,78 @@
 <div align="center">
 
-## Hi there👋, This is Mahdi!
+<img src="./assets/profile-header.svg" alt="Mahdi Nemati — Network Administrator, DevOps and Cloud Infrastructure" width="100%" />
 
-### 😎 About Me
+<br/>
 
-👨🏽‍💻 I'm currently Network administrator at [**Toman**](https://tomanpay.net/).</br>
-🌱 I’m currently learning [**Go**](https://go.dev/) programming language.</br>
-🔭 I'm enthusiast of Network Technologies.<br/>
-📫 If You want to reach me just click [**here**](mailto:nematimahdi88@gmail.com)!
+[![Website](https://img.shields.io/badge/Website-mahdinemati.com-12354A?style=for-the-badge&logo=googlechrome&logoColor=5DE0E9)](https://mahdinemati.com)
+[![Email](https://img.shields.io/badge/Email-Contact-12354A?style=for-the-badge&logo=gmail&logoColor=5DE0E9)](mailto:nematimahdi88@gmail.com)
+[![Telegram](https://img.shields.io/badge/Telegram-me__nemati-12354A?style=for-the-badge&logo=telegram&logoColor=5DE0E9)](https://t.me/me_nemati)
+[![GitHub](https://img.shields.io/badge/GitHub-mahdintm-12354A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mahdintm)
 
-### 📟 GitHub Stats
+</div>
 
-![Profile GitHub stats](https://github-readme-stats.vercel.app/api?username=mahdintm&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
-![Profile GitHub Streak stats](https://github-readme-streak-stats.herokuapp.com/?user=mahdintm&theme=dark&hide_border=false)
-![Most Used Languages stats](https://github-readme-stats.vercel.app/api/top-langs/?username=mahdintm&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## About me
 
-### 🤙🏽 Connect with me
+I'm Mahdi, a network administrator at [Toman](https://tomanpay.net/) with a focus on **network engineering, infrastructure, virtualization and automation**. I enjoy building reliable systems, improving observability, and turning repetitive operational tasks into reproducible tools. I'm currently learning [Go](https://go.dev/).
 
-[![Email](https://img.shields.io/badge/Email-black?style=for-the-badge&logo=gmail&logoColor=blue)](mailto:nematimahdi88@gmail.com)
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/me_nemati)
-[![Website](https://img.shields.io/badge/website-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://mahdinemati.com)
+## Infrastructure toolkit
+
+<img src="./assets/infrastructure-toolkit.svg" alt="Network: MikroTik, FortiGate, FortiWeb and DNS. Platform: Linux, VMware, Docker and NGINX. Reliability: Zabbix, Prometheus, Veeam and PostgreSQL HA. Automation: Python, Bash, Go learning, Git and APIs." width="100%" />
+
+<div align="center">
+
+![Linux](https://img.shields.io/badge/Linux-15283A?style=flat-square&logo=linux&logoColor=F8D552)
+![MikroTik](https://img.shields.io/badge/MikroTik-15283A?style=flat-square&logo=mikrotik&logoColor=white)
+![Fortinet](https://img.shields.io/badge/Fortinet-15283A?style=flat-square&logo=fortinet&logoColor=EE4D5A)
+![VMware](https://img.shields.io/badge/VMware-15283A?style=flat-square&logo=vmware&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-15283A?style=flat-square&logo=docker&logoColor=2496ED)
+![NGINX](https://img.shields.io/badge/NGINX-15283A?style=flat-square&logo=nginx&logoColor=50CD89)
+![Zabbix](https://img.shields.io/badge/Zabbix-15283A?style=flat-square&logo=zabbix&logoColor=FF4757)
+![Prometheus](https://img.shields.io/badge/Prometheus-15283A?style=flat-square&logo=prometheus&logoColor=FF8057)
+![Veeam](https://img.shields.io/badge/Veeam-15283A?style=flat-square&logo=veeam&logoColor=00D15F)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15283A?style=flat-square&logo=postgresql&logoColor=79B8FF)
+![Python](https://img.shields.io/badge/Python-15283A?style=flat-square&logo=python&logoColor=FFD05B)
+![Bash](https://img.shields.io/badge/Bash-15283A?style=flat-square&logo=gnubash&logoColor=9EDB98)
+![Go](https://img.shields.io/badge/Go%20%C2%B7%20Learning-15283A?style=flat-square&logo=go&logoColor=5DE0E9)
+![Git](https://img.shields.io/badge/Git-15283A?style=flat-square&logo=git&logoColor=F88E72)
+
+</div>
+
+## Selected projects
+
+<img src="./assets/project-highlights.svg" alt="Selected repositories: Get-IP-Iran, CounterStrike-IP and WebRTC." width="100%" />
+
+| Repository | Focus |
+| :--- | :--- |
+| [**Get-IP-Iran**](https://github.com/mahdintm/Get-IP-Iran) | Iranian IP address lists for MikroTik. |
+| [**CounterStrike-IP**](https://github.com/mahdintm/CounterStrike-IP) | IP list automation with RouterOS exports and tests. |
+| [**WebRTC**](https://github.com/mahdintm/WebRTC) | JavaScript WebRTC project. |
+
+[Explore all public repositories →](https://github.com/mahdintm?tab=repositories)
+
+## GitHub activity
+
+<div align="center">
+
+<a href="https://github.com/mahdintm">
+  <img src="https://github-readme-stats.vercel.app/api?username=mahdintm&amp;show_icons=true&amp;hide_title=false&amp;hide_border=true&amp;bg_color=0B1728&amp;title_color=5DE0E9&amp;icon_color=5DE0E9&amp;text_color=D5E2F0&amp;ring_color=5DE0E9" alt="GitHub statistics" width="49%" />
+</a>
+<a href="https://github.com/mahdintm?tab=repositories">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahdintm&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=0B1728&amp;title_color=5DE0E9&amp;text_color=D5E2F0" alt="Languages in public repositories" width="49%" />
+</a>
+
+<a href="https://github.com/mahdintm">
+  <img src="https://streak-stats.demolab.com/?user=mahdintm&amp;hide_border=true&amp;background=0B1728&amp;ring=5DE0E9&amp;fire=5DE0E9&amp;currStreakLabel=5DE0E9&amp;sideLabels=9FB3C7&amp;currStreakNum=F3F8FF&amp;sideNums=F3F8FF&amp;dates=9FB3C7" alt="GitHub contribution streak" width="75%" />
+</a>
+
+<a href="https://github.com/mahdintm">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mahdintm&amp;bg_color=0B1728&amp;color=9FB3C7&amp;line=5DE0E9&amp;point=F3F8FF&amp;area=true&amp;hide_border=true&amp;area_color=26789B" alt="Recent GitHub contribution activity graph" width="100%" />
+</a>
+
+<sub>Activity cards reflect available GitHub data and may be cached by their providers.</sub>
+
+<br/>
+
+[**View GitHub achievements**](https://github.com/mahdintm?tab=achievements) · [**Contribution history**](https://github.com/mahdintm#contribution-activity)
 
 </div>

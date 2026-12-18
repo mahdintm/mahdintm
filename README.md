@@ -121,7 +121,7 @@ Infrastructure scripts, API integrations, data validation and automated configur
 
 | Repository | Focus | Stars |
 | :--- | :--- | ---: |
-| [**netatlas-country-ip-lists**](https://github.com/mahdintm/netatlas-country-ip-lists) | Free country IP lists (IPv4 &amp; IPv6) for MikroTik RouterOS, firewalls and network automation. Updated from NetAtlas by NeginCloud every 15 minutes. | 6 |
+| [**netatlas-country-ip-lists**](https://github.com/mahdintm/netatlas-country-ip-lists) | Free country IP lists (IPv4/IPv6) in CIDR, RouterOS, FortiOS, nftables, ipset and JSON. Auto-updated every 15 minutes from NetAtlas by NeginCloud. | 6 |
 | [**CounterStrike-IP**](https://github.com/mahdintm/CounterStrike-IP) | IP list automation with RouterOS exports and tests. | 1 |
 | [**WebRTC**](https://github.com/mahdintm/WebRTC) | JavaScript WebRTC project. | 1 |
 
